@@ -4,3 +4,4 @@ Just a place to list other notebooks, PDFs, textbooks, etc. that will be helpful
 * [nbviewer](http://nbviewer.jupyter.org/)--lots of nice example notebooks
 * [SciPy Lecture Notes](http://www.scipy-lectures.org/)
 * [PHY 546: Python for Scientific Computing](http://bender.astro.sunysb.edu/classes/python-science/)--SUNY Stonybrook graduate course on scientific computing with Python
+* [PHY 150/250: Nonlinear Physics: Modeling Chaos and Complexity](http://csc.ucdavis.edu/~chaos/courses/nlp/) UC Davis course that Alex took. Teaches scientific programming in a lab-like setting.
