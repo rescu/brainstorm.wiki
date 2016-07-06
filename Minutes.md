@@ -1,4 +1,5 @@
 # Meeting Minutes
+Minutes from meetings regarding development of computational science course for undergraduates at Rice University
 
 ## Meeting Dates
 
