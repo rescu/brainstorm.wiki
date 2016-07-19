@@ -5,7 +5,7 @@ With the goal of having a COLL course ready to teach for Spring 2017.
 
 - What are the hard deadlines we must plan for? 
     - Need faculty/college to sponsor COLL course.
-    - Need syllabus or course description by approximately Oct 1st (REVISE after talking to Robin Page).
+    - Need syllabus or course description by approximately Oct 1st (REVISE after talking to Robin Paige).
 - What deadlines do we want to impose upon ourselves?
 
 ## Course Skeleton
