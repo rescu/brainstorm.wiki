@@ -1,23 +1,38 @@
 
 
-## Timeline for course development
+## Course development timeline
 With the goal of having a COLL course ready to teach for Spring 2017.
 
-- What are the hard deadlines we must plan for? 
-    - Need faculty/college to sponsor COLL course.
-    - Need syllabus or course description by approximately Oct 1st (REVISE after talking to Robin Paige).
-- What deadlines do we want to impose upon ourselves?
+1. July 
+   * Sketch out more ideas for course timeline and content.
+
+2. August
+
+   * **Aug 1st** Find faculty/college to sponsor the course. 
+   * Write syllabus draft.
+
+3. September 
+
+   * Feedback on syllabus from faculty advisor and/or CTE.
+
+4. October
+    
+    * **Oct 1st** Syllabus and proposal form.
+
+5. November
+6. December
 
 ## Course Skeleton
 This is the "bones" to which we will assign the "meat" later.
 
 We have discussed before that most physical problems can teach any programming concept, so we have decided to brainstorm which programming concepts we want to teach first then assign relevant physical problems. Of course some physical problems are easier than others and should come first chronologically.
 
-
-### Programming concepts
+### Course Timeline
 This is a skeleton of programming concepts to teach. This answers "what programming concepts do we want them to learn by the end of the semester?" This is not necessarily meant to be taught in chronological order, but there is somewhat of a hierarchy. 
 
-1. Tier One
+Perhaps we organize course into coarse "chunks". For example split the 16 weeks of the semester into 5 chunks of 3 weeks. Each chunk develops code centered around a physical problem. Programming concepts progress within a chunk and across chunks according to the programming concepts at hand.
+
+1. Tier One 
     - Logical operations. Conditional statements.
     - Data structures. What is a list versus dictionary.
     - Syntax.
