@@ -2,6 +2,7 @@
 
 * [Timeline](https://github.com/rescu/brainstorm/wiki/Development-Timeline)
 * [Guidelines](https://github.com/rescu/brainstorm/wiki/Development-Guidelines)
+* [Resources](https://github.com/rescu/brainstorm/wiki/Resources)
 
 ### Course Content
 
