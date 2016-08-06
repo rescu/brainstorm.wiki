@@ -43,21 +43,19 @@ Perhaps we organize course into coarse "chunks". For example split the 16 weeks 
 
 1. Setup.
     - Intro and motivation
-    - Conda or Cloud 9
-   
-1. Projectile motion
+    - Conda or Cloud 9   
+2. Projectile motion
     - Introduce Tier one concepts: syntax, logic, data structures, loops.
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1.
-1.
-1.
-1.
-1.
-1.
-1.
+3. TBD
+4. TBD
+5. TBD
+6. TBD
+7. TBD
+8. TBD
+9. TBD
+10. TBD
+11. TBD
+11. TBD
+11. TBD
+11. TBD
+11. TBD
