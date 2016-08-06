@@ -27,10 +27,6 @@ This is the "bones" to which we will assign the "meat" later.
 
 We have discussed before that most physical problems can teach any programming concept, so we have decided to brainstorm which programming concepts we want to teach first then assign relevant physical problems. Of course some physical problems are easier than others and should come first chronologically.
 
-### Course Timeline
-This is a skeleton of programming concepts to teach. This answers "what programming concepts do we want them to learn by the end of the semester?" This is not necessarily meant to be taught in chronological order, but there is somewhat of a hierarchy. 
-
-Perhaps we organize course into coarse "chunks". For example split the 16 weeks of the semester into 5 chunks of 3 weeks. Each chunk develops code centered around a physical problem. Programming concepts progress within a chunk and across chunks according to the programming concepts at hand.
 
 1. Tier One 
     - Logical operations. Conditional statements.
@@ -48,6 +44,27 @@ Perhaps we organize course into coarse "chunks". For example split the 16 weeks 
     - Objects
     - Modules. Import.
 
+
+### Course Timeline
+This is a skeleton of programming concepts to teach. This answers "what programming concepts do we want them to learn by the end of the semester?" This is not necessarily meant to be taught in chronological order, but there is somewhat of a hierarchy. 
+
+Perhaps we organize course into coarse "chunks". For example split the 16 weeks of the semester into 5 chunks of 3 weeks. Each chunk develops code centered around a physical problem. Programming concepts progress within a chunk and across chunks according to the programming concepts at hand.
+
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
+1. Course 0:
 ### Practical skills to teach
 This a list of practical skills that we find useful for scientists.
 
