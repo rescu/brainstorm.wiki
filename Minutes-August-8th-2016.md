@@ -1,51 +1,46 @@
-Brainstorming about course
+Dan's comments:  Every course should have a visualization. For example, during exercise of projectile motion, we (most interesting with least amount of work). Use strengths of medium that we are teaching in, web-based has visualization.
 
+Fingers-crossed for 2 hour block from the registrar.
 
-Tier 1:
-- simple examples that show usage of logical operations, syntax, data structures.
-- later loops/iteration.
+Class 0
+-------
 
-Dan - Every course should have a visualization. For example, during exercise of projectile motion, we (most interesting with least amount of work). Use strengths of medium that we are teaching in, web-based has visualization.
-
-Fingers-crossed for 2 hour block.
-Outline for Class 0:
 1. Introduction and motivation for the course (10 min)
-    a. Pitch the idea of course
+    1. Pitch the idea of course
         - Pairing programming concepts with physical concepts. Make programming fun.
-
-    b. Describe our own experiences learning programming. We want to promote effective habits.
+        - Why python?
+    2. Describe our own experiences learning programming. We want to promote effective habits.
         - Standard model of programming: one-off scripts, rewrite same thing over and over; 
         - Why am I writing a program to do trapezoid rule.
         - Programming in how do scientists actually do science (or how we should).
-        - We think programming is essential tool for all scientists.
-        
-    b. Why are we doing this?
+        - We think programming is essential tool for all scientists. 
+    3. Why are we doing this?
         - Work programming. 
-        - Programming concepts are not useful in a vacuum, only in .
- 
-    c. Why Python?
-
+        - Programming concepts are not useful in a vacuum, only in combination.
+        - Coat concepts that are boring (in isolation) in stuff that isn't boring.
 2. Setup python workspace
-    a. Distributed Cloud 9
+    1. Distributed Cloud 9
         - Pros: uniformity;
         - Cons: limited memory;
-    a. Local install with Anaconda
+    2. Local install with Anaconda
         - Pros: how do we see their work (over the shoulder)?
         - Cons: may have unforeseen problems on Windows.
-    b. Will and Alex should check out 
+    3. Will and Alex should check out cloud 9. Dan check outs conda.
 
-Class 1:
+Class 1
+-------
+
 1. Outline
-    a. Physical concept: projectile motion.
-    b. Programming concepts: logical operations, syntax, data structures, loops/iteration.
- 
+    1. Physical concept: projectile motion.
+    2. Programming concepts: logical operations, syntax, data structures, loops/iteration.
 2. Objective of class
-    a. We provide a plotting function that takes a specific type of input: Set of ordered pairs.
-
+    1. We provide a plotting function that takes a specific type of input: Set of ordered pairs.
 3. Content of the notebook
-    a. Mini lecture notes about projectile motion. 
-    b. Can show the final goal without revealing all the answers.
-    c. For loop that creates a set of (x, y) pairs for trivial function (flat line, or sine wave).
-    d. Excercises
-       - Change 
-
+    1. Mini lecture notes about projectile motion. 
+        - Equation of projectile motion. Little video.
+    2. What is today's goal? (show the final goal without revealing all the answers.)
+        - Show pretty plot or animation.
+    3. For loop that creates a set of (x, y) pairs for trivial function (flat line, or sine wave).
+    4. Exercises
+        - Change the function in the loop.
+        - Add drag term to the projectile motion.
