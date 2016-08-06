@@ -10,8 +10,8 @@
 
 ### Minutes
 
-* [8 August 2016](https://github.com/rescu/brainstorm/wiki/Minutes-August-8th-2016)
-* [20 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-20th-2016)
-* [13 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-13th-2016)
-* [6 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-6th-2016) 
-* [29 June 2016](https://github.com/rescu/brainstorm/wiki/Minutes-June-29th-2016)
+1. [29 June 2016](https://github.com/rescu/brainstorm/wiki/Minutes-June-29th-2016)
+2. [6 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-6th-2016) 
+3. [13 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-13th-2016)
+4. [20 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-20th-2016)
+5. [8 August 2016](https://github.com/rescu/brainstorm/wiki/Minutes-August-8th-2016)
