@@ -1,1 +1,16 @@
-[Development Guidelines](https://github.com/rescu/brainstorm/wiki/Development-Guidelines)
+### Development
+
+[Timeline](https://github.com/rescu/brainstorm/wiki/Development-Timeline)
+[Guidelines](https://github.com/rescu/brainstorm/wiki/Development-Guidelines)
+
+### Course Content
+
+[Lab Session Outline](https://github.com/rescu/brainstorm/wiki/Lab-Session-Skeleton)
+
+### Minutes
+
+[8 August 2016](https://github.com/rescu/brainstorm/wiki/Minutes-August-8th-2016)
+[20 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-20th-2016)
+[13 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-13th-2016)
+[6 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-6th-2016) 
+[29 June 2016](https://github.com/rescu/brainstorm/wiki/Minutes-June-29th-2016)
