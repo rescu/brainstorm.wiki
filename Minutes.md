@@ -3,6 +3,7 @@ Minutes from meetings regarding development of computational science course for 
 
 ## Meeting Dates
 
+ * [8 August 2016](https://github.com/rescu/brainstorm/wiki/Minutes-August-8th-2016)
  * [20 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-20th-2016)
  * [13 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-13th-2016)
  * [6 July 2016](https://github.com/rescu/brainstorm/wiki/Minutes-July-6th-2016) 
