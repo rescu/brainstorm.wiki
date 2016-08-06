@@ -50,21 +50,29 @@ This is a skeleton of programming concepts to teach. This answers "what programm
 
 Perhaps we organize course into coarse "chunks". For example split the 16 weeks of the semester into 5 chunks of 3 weeks. Each chunk develops code centered around a physical problem. Programming concepts progress within a chunk and across chunks according to the programming concepts at hand.
 
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
-1. Course 0:
+### Lab sessions
+
+1. Setup.
+    - Intro and motivation
+    - Conda or Cloud 9
+   
+2. Projectile motion
+    - Introduce Tier one concepts: syntax, logic, data structures, loops.
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+
 ### Practical skills to teach
 This a list of practical skills that we find useful for scientists.
 
