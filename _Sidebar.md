@@ -6,7 +6,8 @@
 
 ### Course Content
 
-[Lab Session Outline](https://github.com/rescu/brainstorm/wiki/Lab-Session-Skeleton)
+* [Course Timeline](https://github.com/rescu/brainstorm/wiki/Timeline-and-Skeleton)
+* [Lab Session Outline](https://github.com/rescu/brainstorm/wiki/Lab-Session-Skeleton)
 
 ### Minutes
 
