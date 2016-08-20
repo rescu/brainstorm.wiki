@@ -1,6 +1,4 @@
 ## Course Skeleton
-This is the "bones" to which we will assign the "meat" later.
-
 We have discussed before that most physical problems can teach any programming concept, so we have decided to brainstorm which programming concepts we want to teach first then assign relevant physical problems. Of course some physical problems are easier than others and should come first chronologically.
 
 1. Tier One 
@@ -18,43 +16,39 @@ We have discussed before that most physical problems can teach any programming c
     - Objects
     - Modules. Import. Namespaces.
 
-
-### Practical skills to teach
-This a list of practical skills that we find useful for scientists.
-
-- Dealing with big data.
-- How to answer your own questions. Googling/stack overflow.
-- Using work of other people. Installing and using third party software to make your life easier.
-- Sharing code on Github. Collaborative/social coding.
-
-### Physical problems
-This is a list of physical problems that would be cool to talk about.
-
-- ENTER PROBLEMS HERE.
-
+### Teaching goals
+- What programming concepts do we want them to understand by the end of the course?
+- What makes our course different than other courses?
 
 ### Course Timeline
-This is a skeleton of programming concepts to teach. This answers "what programming concepts do we want them to learn by the end of the semester?" This is not necessarily meant to be taught in chronological order, but there is somewhat of a hierarchy. 
-
-Perhaps we organize course into coarse "chunks". For example split the 16 weeks of the semester into 5 chunks of 3 weeks. Each chunk develops code centered around a physical problem. Programming concepts progress within a chunk and across chunks according to the programming concepts at hand.
+The first half of the course will focus on mechanical problems, such as projectile motion, harmonic motion, and pendulum, the second half of the course will be molecular dynamics related. Keep everything in 1D.
 
 ### Lab sessions
 
 1. Setup.
     - Intro and motivation
-    - Conda or Cloud 9   
+    - Conda or Cloud 9
 2. Projectile motion
     - Introduce Tier one concepts: syntax, logic, data structures, loops.
-3. TBD
-4. TBD
-5. TBD
-6. TBD
-7. TBD
-8. TBD
+3. Projectile motion with air resistance
+    - Introduce functions.
+    - Develop Tier one concepts.
+4. Harmonic motion spring or pendulum
+    - Develop Tier one concepts.
+5. Harmonic motion pendulum solving nonlinear equations
+    - Develop Tier one concepts.
+    - Using outside libraries.
+6. Stochastic motion. 
+    - Random walk. 
+    - Introduce Tier two concepts: refactoring, functions.
+7. Diffusion in a potential. 
+    - Generating trajectories with Brownian motion
+8. Diffusion in a potential
+    - Diagonalizing diffusion operator.
 9. TBD
 10. TBD
 11. TBD
 11. TBD
 11. TBD
 11. TBD
-11. TBD
+11. Social coding, documentation, version control.
