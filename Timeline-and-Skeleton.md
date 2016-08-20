@@ -11,13 +11,12 @@ We have discussed before that most physical problems can teach any programming c
 
 2. Tier Two 
     - Scope.
-    - Namespaces.
     - Functions. Refactoring.
     - Objects.
 
 3. Tier three 
     - Objects
-    - Modules. Import.
+    - Modules. Import. Namespaces.
 
 
 ### Practical skills to teach
