@@ -18,12 +18,12 @@ TwoChainz, IceTea
 
 ## Outline and Tentative Schedule
 1. Introduction and setup ~ 1 week
-- Introduction to course and goals
-- Examples of computing in science here at Rice (ie where are these skills used / what kind of real problems)
-- Python installation & setup
+ - Introduction to course and goals
+ - Examples of computing in science here at Rice (ie where are these skills used / what kind of real problems)
+ - Python installation & setup
 2. Projectile Motion ~ 4 weeks
-- Programming Goals : for-loops, basic math, expressions, data types ( lists, basic types ), logic and basic interaction (user input)
-- Description : 
+ - Programming Goals : for-loops, basic math, expressions, data types ( lists, basic types ), logic and basic interaction (user input)
+ - Description : 
 3. Projectile Motion with air resistance ~ 2 weeks
 4. Harmonic Motion ~ 3 weeks
 
