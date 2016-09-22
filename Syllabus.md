@@ -1,5 +1,7 @@
 # COLL XXXX -- Scientific Python by Example: An Introduction to Computing for Scientists and Engineers
 
+See [this link](https://ga.rice.edu/syllabus/). Need to include this BS
+
 ## Instructors
 TwoChainz, IceTea
 
