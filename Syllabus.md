@@ -24,7 +24,8 @@ TwoChainz, IceTea
 2. Projectile Motion ~ 4 weeks
  - Programming Goals : 
    - for-loops, basic math, expressions, data types ( lists, basic types ), logic and basic interaction (user input)
- - Lesson Plan :
+ - Lesson Plan 
+
    - Introduce students to idea / physics of projectile motion due to free-fall in gravity  
    - Provide students with a notebook, lesson_1, which contains a guided section on the basic equations of projectile motion  
    - Work through example of 1D motion and show students how to plot results with provided application/package  
